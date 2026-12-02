@@ -1,0 +1,7 @@
+Stage 19 — Google Tag Manager and social integration
+Baseline: user-supplied Stage 18.2 ZIP.
+GTM: GTM-5RH92DSK installed once immediately after head in all 10 HTML pages.
+Social: verified supplied URLs in header and footer on all pages; homepage and locations sections; Organization sameAs.
+Custom GTM event: social_click (social_platform, social_placement, link_url).
+In Tag Manager configure Google tag with your GA4 measurement ID, if not already configured. Create a Custom Event trigger named social_click and a GA4 Event tag for social_click, using Data Layer Variables for the three parameters. Preview with Tag Assistant, then publish. Confirm in GA4 Realtime/DebugView. Do not duplicate existing tags. Review consent/privacy requirements before enabling measurement.
+Existing social sharing metadata retained. CNAME, hero images, products, forms, sitemap and existing app.js unchanged.

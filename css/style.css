@@ -706,3 +706,19 @@ a.button:focus-visible,.main-nav a:focus-visible,.text-link:focus-visible{
 .location-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; margin-bottom: 16px; }
 .location-smallprint { font-size: .9rem; opacity: .82; }
 .location-address { line-height: 1.55; }
+
+/* Stage 19: social integration */
+.pv-header-actions{display:flex;align-items:center;gap:12px;justify-self:end}
+.pv-social-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pv-social-links a,.site-footer .pv-social-links a{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:36px;min-height:36px;padding:7px;margin:0;border:1px solid #23466f;border-radius:9px;color:#c6d7eb;background:#08111d;text-decoration:none;transition:background .18s,border-color .18s,color .18s}
+.pv-social-links a:hover{color:#fff;border-color:var(--blue);background:#10315b}
+.pv-social-links a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.pv-social-links svg{width:20px;height:20px;flex:none}
+.pv-footer-follow{margin-top:18px}
+.pv-footer-follow h3{margin-bottom:9px}
+.pv-social-panel{border:1px solid var(--line);border-radius:var(--radius);background:radial-gradient(ellipse at top,#102a49,#08111d 65%);padding:clamp(24px,5vw,56px);text-align:center}
+.pv-social-panel h2{margin:10px 0}
+.pv-social-panel>p:not(.eyebrow){max-width:660px;margin:12px auto 24px;color:var(--muted)}
+.pv-social-panel .pv-social-links{justify-content:center}
+.pv-social-panel .pv-social-links a{min-height:48px;padding:12px 20px;min-width:145px;font-weight:700}
+.pv-social-section{padding-top:24px;padding-bottom:32px}
